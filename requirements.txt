@@ -1,0 +1,7 @@
+transformers<5.0
+torch
+fastapi
+uvicorn
+python-multipart
+jinja2
+pypdf
